@@ -1,0 +1,922 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>棋栱影院_城市沉浸式观影空间_棋栱影院会员与影讯</title>
+<meta name="description" content="棋栱影院是城市沉浸式观影空间，提供激光巨幕、杜比全景声、会员权益、每日影讯与主题活动，让每一次观影都成为值得记住的夜晚。">
+<meta name="keywords" content="棋栱影院,沉浸式观影,巨幕影厅,会员权益,影讯">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#1f5f8b;
+    --brand-deep:#123c59;
+    --brand-light:#e8f1f7;
+    --accent:#e0a43c;
+    --accent-soft:#fbf2df;
+    --ink:#1c2a33;
+    --ink-soft:#4a5c68;
+    --line:#d5e2ea;
+    --bg:#f6f9fb;
+    --white:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(18,60,89,.10);
+    --shadow-hover:0 16px 40px rgba(18,60,89,.18);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,.95rem + .15vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover,a:focus-visible{color:var(--accent);outline:none}
+  h1,h2,h3{line-height:1.3;font-weight:700;letter-spacing:.5px}
+  .wrap{width:min(1180px,92vw);margin-inline:auto}
+
+  /* ===== 顶部导航 ===== */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(246,249,251,.9);
+    backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{display:flex;align-items:center;gap:.55rem;font-size:clamp(1.05rem,1.5vw,1.35rem);font-weight:800;color:var(--brand-deep);letter-spacing:1px}
+  .logo-mark{
+    width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+    display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+    box-shadow:0 6px 14px rgba(31,95,139,.35);
+  }
+  .nav-links{display:flex;align-items:center;gap:.35rem;list-style:none;flex-wrap:wrap}
+  .nav-links a{
+    display:inline-block;padding:.45rem .8rem;border-radius:999px;
+    font-size:.92rem;color:var(--ink-soft);font-weight:500;transition:.25s;
+  }
+  .nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand-deep)}
+  .nav-cta{
+    display:inline-block;padding:.5rem 1.1rem;border-radius:999px;
+    background:var(--brand);color:#fff!important;font-weight:600;font-size:.9rem;
+    transition:.25s;box-shadow:0 6px 16px rgba(31,95,139,.28);
+  }
+  .nav-cta:hover,.nav-cta:focus-visible{background:var(--brand-deep);transform:translateY(-1px)}
+  .nav-toggle{
+    display:none;background:none;border:1px solid var(--line);border-radius:10px;
+    width:42px;height:42px;cursor:pointer;color:var(--brand-deep);font-size:1.25rem;
+  }
+  .nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+  /* ===== Hero ===== */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:linear-gradient(120deg,var(--brand-deep) 0%,var(--brand) 62%,#2c7ba6 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 82% 18%,rgba(224,164,60,.32),transparent 46%),
+               radial-gradient(circle at 8% 88%,rgba(255,255,255,.14),transparent 42%);
+    pointer-events:none;
+  }
+  .hero-inner{
+    position:relative;z-index:2;
+    display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;
+    padding:clamp(2.6rem,6vw,5rem) 0;
+  }
+  .hero h1{font-size:clamp(1.85rem,4.1vw,3rem);letter-spacing:1.5px;margin-bottom:1rem}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero p{font-size:clamp(.95rem,1.15vw,1.06rem);color:rgba(255,255,255,.88);max-width:34em;margin-bottom:1.6rem}
+  .hero-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.8rem}
+  .hero-tags span{
+    padding:.32rem .85rem;border-radius:999px;font-size:.82rem;
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+    color:#f2f8fc;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+  .btn{
+    display:inline-block;padding:.72rem 1.6rem;border-radius:999px;font-weight:600;
+    font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.25s;
+    font-family:inherit;
+  }
+  .btn-primary{background:var(--accent);color:#231a06;box-shadow:0 10px 24px rgba(224,164,60,.38)}
+  .btn-primary:hover,.btn-primary:focus-visible{background:#f0b955;transform:translateY(-2px);color:#231a06}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+  .btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff}
+  .hero-figure{position:relative}
+  .hero-figure img{
+    border-radius:calc(var(--radius) + 8px);
+    box-shadow:0 30px 60px rgba(4,26,41,.45);
+    aspect-ratio:4/3;object-fit:cover;width:100%;
+  }
+  .hero-badge{
+    position:absolute;left:-.6rem;bottom:-.9rem;
+    background:#fff;color:var(--brand-deep);border-radius:14px;
+    padding:.7rem 1.05rem;box-shadow:var(--shadow);font-size:.82rem;
+    display:flex;align-items:center;gap:.6rem;max-width:88%;
+  }
+  .hero-badge strong{color:var(--accent);font-size:1.15rem;line-height:1}
+
+  /* ===== 通用 section ===== */
+  section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+  .sec-head{max-width:46rem;margin-bottom:2.2rem}
+  .sec-kicker{
+    display:inline-block;font-size:.78rem;letter-spacing:2.5px;font-weight:700;
+    color:var(--brand);background:var(--brand-light);padding:.28rem .8rem;
+    border-radius:999px;margin-bottom:.8rem;
+  }
+  .sec-head h2{font-size:clamp(1.45rem,2.6vw,2rem);color:var(--brand-deep);margin-bottom:.7rem}
+  .sec-head p{color:var(--ink-soft);font-size:.97rem}
+
+  /* ===== 特色 Grid ===== */
+  .feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.4rem}
+  .feature-card{
+    background:var(--white);border-radius:var(--radius);padding:1.7rem 1.5rem;
+    border:1px solid var(--line);box-shadow:var(--shadow);transition:.3s;
+    display:flex;flex-direction:column;gap:.6rem;
+  }
+  .feature-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#bcd6e6}
+  .feature-icon{
+    width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+    background:var(--accent-soft);color:var(--brand-deep);font-size:1.3rem;font-weight:800;
+  }
+  .feature-card h3{font-size:1.08rem;color:var(--brand-deep)}
+  .feature-card p{font-size:.92rem;color:var(--ink-soft)}
+
+  /* ===== 影厅卡片 + 筛选 ===== */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.8rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    padding:.42rem 1.05rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+    transition:.22s;font-family:inherit;font-weight:500;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,95,139,.28)}
+  .hall-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}
+  .hall-card{
+    background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    box-shadow:var(--shadow);transition:.3s;display:flex;flex-direction:column;
+  }
+  .hall-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+  .hall-card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+  .hall-card:hover img{transform:scale(1.05)}
+  .hall-media{overflow:hidden}
+  .hall-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .hall-body h3{font-size:1.05rem;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+  .hall-body h3 .tag{font-size:.7rem;font-weight:600;background:var(--accent-soft);color:#8a6416;padding:.15rem .55rem;border-radius:999px}
+  .hall-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+  .hall-meta{display:flex;justify-content:space-between;align-items:center;font-size:.83rem;color:var(--brand);border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.2rem}
+  .hall-like{
+    background:none;border:none;cursor:pointer;font-family:inherit;font-size:.85rem;
+    color:var(--ink-soft);display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+    padding:.2rem .4rem;border-radius:8px;
+  }
+  .hall-like:hover{color:var(--brand);background:var(--brand-light)}
+  .hall-like:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+  .hall-like.liked{color:var(--accent);font-weight:600}
+  .empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem 1rem;font-size:.95rem}
+
+  /* ===== 影讯时间表 ===== */
+  .schedule{background:linear-gradient(180deg,#eef5f9,#f6f9fb)}
+  .search-row{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+  .search-box{position:relative;flex:1 1 260px;max-width:420px}
+  .search-box input{
+    width:100%;padding:.72rem 1rem .72rem 2.6rem;border-radius:999px;
+    border:1px solid var(--line);background:#fff;font-family:inherit;font-size:.94rem;color:var(--ink);
+    transition:.2s;
+  }
+  .search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(31,95,139,.13)}
+  .search-box::before{
+    content:"⌕";position:absolute;left:1rem;top:50%;transform:translateY(-50%);
+    color:var(--brand);font-size:1.3rem;line-height:1;
+  }
+  .search-hint{font-size:.85rem;color:var(--ink-soft)}
+  .movie-list{display:flex;flex-direction:column;gap:.9rem}
+  .movie-row{
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    display:grid;grid-template-columns:96px 1fr auto;gap:1rem;align-items:center;
+    padding:.9rem 1.1rem;transition:.25s;
+  }
+  .movie-row:hover{border-color:#bcd6e6;box-shadow:0 8px 22px rgba(18,60,89,.09);transform:translateX(3px)}
+  .movie-row img{width:96px;height:66px;object-fit:cover;border-radius:9px}
+  .movie-info h3{font-size:1rem;color:var(--brand-deep);margin-bottom:.15rem}
+  .movie-info p{font-size:.84rem;color:var(--ink-soft)}
+  .showtime{display:flex;flex-wrap:wrap;gap:.45rem;justify-content:flex-end}
+  .showtime span{
+    font-size:.8rem;padding:.25rem .7rem;border-radius:8px;
+    background:var(--brand-light);color:var(--brand-deep);font-weight:600;white-space:nowrap;
+  }
+  .no-result{background:#fff;border:1px dashed var(--line);border-radius:14px;padding:1.6rem;text-align:center;color:var(--ink-soft);font-size:.92rem}
+
+  /* ===== 会员权益 ===== */
+  .member-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem}
+  .member-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.8rem 1.5rem;box-shadow:var(--shadow);transition:.3s;position:relative;overflow:hidden;
+  }
+  .member-card::before{
+    content:"";position:absolute;inset:0 0 auto 0;height:4px;
+    background:linear-gradient(90deg,var(--brand),var(--accent));
+  }
+  .member-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+  .member-card .price{font-size:1.7rem;font-weight:800;color:var(--brand-deep);margin:.4rem 0 .2rem}
+  .member-card .price small{font-size:.8rem;font-weight:500;color:var(--ink-soft)}
+  .member-card h3{font-size:1.05rem;color:var(--brand);margin-bottom:.5rem}
+  .member-card ul{list-style:none;display:flex;flex-direction:column;gap:.45rem;margin:1rem 0 1.2rem;font-size:.9rem;color:var(--ink-soft)}
+  .member-card li::before{content:"✓";color:var(--accent);font-weight:800;margin-right:.5rem}
+  .fav-btn{
+    width:100%;padding:.65rem;border-radius:10px;border:1px solid var(--brand);
+    background:#fff;color:var(--brand);font-family:inherit;font-size:.9rem;font-weight:600;
+    cursor:pointer;transition:.22s;
+  }
+  .fav-btn:hover,.fav-btn:focus-visible{background:var(--brand-light)}
+  .fav-btn.saved{background:var(--accent);border-color:var(--accent);color:#231a06}
+
+  /* ===== 活动 / 动态 ===== */
+  .news-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:1.5rem;align-items:stretch}
+  .news-main{
+    background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    box-shadow:var(--shadow);display:flex;flex-direction:column;
+  }
+  .news-main img{aspect-ratio:16/9;object-fit:cover;width:100%}
+  .news-main .news-body{padding:1.4rem 1.5rem 1.6rem;display:flex;flex-direction:column;gap:.6rem}
+  .news-main h3{font-size:1.2rem;color:var(--brand-deep)}
+  .news-main p{font-size:.93rem;color:var(--ink-soft)}
+  .news-side{display:flex;flex-direction:column;gap:1rem}
+  .news-item{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.25rem;
+    box-shadow:0 6px 18px rgba(18,60,89,.07);transition:.25s;flex:1;
+  }
+  .news-item:hover{transform:translateY(-4px);border-color:#bcd6e6}
+  .news-item h4{font-size:.99rem;color:var(--brand-deep);margin-bottom:.35rem;line-height:1.5}
+  .news-item p{font-size:.86rem;color:var(--ink-soft)}
+  .news-item time{font-size:.76rem;color:var(--brand);letter-spacing:.5px}
+
+  /* ===== FAQ ===== */
+  .faq{max-width:820px;margin-inline:auto}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:13px;margin-bottom:.75rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;font-family:inherit;
+    font-size:1rem;font-weight:600;color:var(--brand-deep);padding:1rem 1.2rem;
+    cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+    transition:.2s;
+  }
+  .faq-q:hover{background:var(--brand-light)}
+  .faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+  .faq-q .arw{transition:transform .3s;color:var(--brand);font-size:1.1rem}
+  .faq-item.open .faq-q .arw{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .faq-a p{padding:0 1.2rem 1.1rem;font-size:.92rem;color:var(--ink-soft)}
+
+  /* ===== 页脚 ===== */
+  .site-footer{background:var(--brand-deep);color:#c9dbe7;padding:3rem 0 1.6rem}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+  .footer-brand .logo{color:#fff;margin-bottom:.8rem}
+  .footer-brand p{font-size:.88rem;color:#a8c4d6;max-width:26em}
+  .footer-col h4{font-size:.95rem;color:#fff;margin-bottom:.9rem;letter-spacing:.5px}
+  .footer-col ul{list-style:none;display:flex;flex-direction:column;gap:.5rem;font-size:.87rem}
+  .footer-col a{color:#a8c4d6;transition:.2s}
+  .footer-col a:hover,.footer-col a:focus-visible{color:var(--accent)}
+  .footer-bottom{
+    margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);
+    display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;font-size:.82rem;color:#8fb0c4;
+  }
+
+  /* ===== Toast & 回到顶部 ===== */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--brand-deep);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+    font-size:.88rem;box-shadow:0 12px 28px rgba(4,26,41,.35);opacity:0;pointer-events:none;
+    transition:.35s;z-index:200;max-width:88vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .to-top{
+    position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+    box-shadow:0 10px 24px rgba(31,95,139,.4);opacity:0;pointer-events:none;
+    transition:.3s;z-index:150;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover,.to-top:focus-visible{background:var(--brand-deep)}
+
+  /* ===== 响应式 ===== */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:2rem}
+    .hero-figure{max-width:620px;width:100%}
+    .news-grid{grid-template-columns:1fr}
+    .footer-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block}
+    .nav-links{
+      position:absolute;top:100%;left:0;right:0;
+      background:#fff;flex-direction:column;align-items:stretch;
+      padding:.6rem 4vw 1rem;gap:.15rem;border-bottom:1px solid var(--line);
+      box-shadow:0 18px 32px rgba(18,60,89,.13);
+      display:none;
+    }
+    .nav-links.open{display:flex}
+    .nav-links a{padding:.7rem .9rem;border-radius:10px}
+    .nav-cta{text-align:center;margin-top:.3rem}
+    .nav-bar{position:relative}
+    .movie-row{grid-template-columns:76px 1fr;gap:.8rem}
+    .movie-row img{width:76px;height:58px}
+    .showtime{grid-column:1/-1;justify-content:flex-start}
+    .hero-badge{position:static;margin-top:.9rem;max-width:100%}
+    .footer-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:480px){
+    .hall-grid,.feature-grid,.member-grid{grid-template-columns:1fr}
+    .hero-actions .btn{width:100%;text-align:center}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="棋栱影院首页">
+      <span class="logo-mark" aria-hidden="true">棋</span>棋栱影院
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="打开导航菜单">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#halls">影厅矩阵</a></li>
+      <li><a href="#schedule">今日影讯</a></li>
+      <li><a href="#member">会员权益</a></li>
+      <li><a href="#activity">品牌动态</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#contact" class="nav-cta">到店指引</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">棋栱影院，让每一帧光影<em>落子有声</em></h1>
+        <p>棋栱影院是一座以沉浸式体验为核心的城市观影空间。我们把激光巨幕、杜比全景声与细腻的座椅工艺融进同一座影厅，让观影像一场从容的棋局——每一步视听，都恰到好处。</p>
+        <div class="hero-tags">
+          <span>激光巨幕</span>
+          <span>杜比全景声</span>
+          <span>舒适躺椅</span>
+          <span>会员积分</span>
+        </div>
+        <div class="hero-actions">
+          <a href="#schedule" class="btn btn-primary">查看今日影讯</a>
+          <a href="#member" class="btn btn-ghost">了解会员权益</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=80" alt="棋栱影院沉浸式激光巨幕影厅内景，深蓝色座椅与银幕灯光" width="1200" height="900" loading="eager">
+        <figcaption class="hero-badge">
+          <strong>4K</strong>
+          <span>激光巨幕 · 全景声<br>每场都是首映质感</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌特色 -->
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">ABOUT 棋栱</span>
+        <h2 id="features-title">一家把观影细节做厚的影院</h2>
+        <p>棋栱影院从银幕亮度、声场校准到入场动线，逐项打磨。我们希望观众走进影厅的那一刻，节奏就慢下来，注意力回到画面里。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">◉</div>
+          <h3>激光巨幕放映</h3>
+          <p>棋栱影院主力影厅采用双机激光放映，银幕亮度与色彩稳定，暗部层次保留完整，夜戏与科幻场景更具纵深。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">◎</div>
+          <h3>全景声声场校准</h3>
+          <p>每季度对影厅进行声压与延时校准，声道定位清晰，对白与配乐各归其位，长时间观看也不易疲劳。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">▣</div>
+          <h3>阶梯式舒适座椅</h3>
+          <p>阶梯排距与坐深经过重新测算，前排不仰头、后排不遮挡；扶手预留饮品位，长时间观影更松弛。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">✦</div>
+          <h3>会员专属场次</h3>
+          <p>棋栱影院为会员保留黄金时段座位与提前选座权益，积分可兑换观影券、卖品与主题专场。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影厅矩阵 + 筛选 -->
+  <section id="halls" aria-labelledby="halls-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">HALLS 影厅矩阵</span>
+        <h2 id="halls-title">按场景选择你的观影席位</h2>
+        <p>棋栱影院设有巨幕厅、全景声厅、亲子厅与私享厅四类空间，按类型筛选，快速找到适合本次出行的影厅。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="影厅类型筛选">
+        <button class="chip active" data-filter="all" type="button">全部影厅</button>
+        <button class="chip" data-filter="giant" type="button">激光巨幕</button>
+        <button class="chip" data-filter="atmos" type="button">全景声厅</button>
+        <button class="chip" data-filter="family" type="button">亲子厅</button>
+        <button class="chip" data-filter="private" type="button">私享厅</button>
+      </div>
+      <div class="hall-grid" id="hallGrid">
+        <article class="hall-card" data-type="giant">
+          <div class="hall-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=80" alt="棋栱影院激光巨幕厅的宽阔银幕与阶梯座位" loading="lazy" width="800" height="500">
+          </div>
+          <div class="hall-body">
+            <h3>棋栱巨幕厅 <span class="tag">主力厅</span></h3>
+            <p>22 米宽银幕搭配双机激光放映，适合科幻、动作与视效大片，画面边缘畸变控制良好。</p>
+            <div class="hall-meta">
+              <span>286 座 · 4K 激光</span>
+              <button class="hall-like" type="button" data-count="126" aria-pressed="false">♥ <span>126</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="hall-card" data-type="atmos">
+          <div class="hall-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=80" alt="棋栱影院全景声厅的环绕音响与蓝色氛围灯光" loading="lazy" width="800" height="500">
+          </div>
+          <div class="hall-body">
+            <h3>全景声厅 <span class="tag">音效</span></h3>
+            <p>顶置与侧环绕声道协同，音乐片、悬疑片的空间感更突出，低频收放干净不轰头。</p>
+            <div class="hall-meta">
+              <span>148 座 · 杜比全景声</span>
+              <button class="hall-like" type="button" data-count="98" aria-pressed="false">♥ <span>98</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="hall-card" data-type="family">
+          <div class="hall-media">
+            <img src="https://images.unsplash.com/photo-1574267432553-4b4628081c31?auto=format&fit=crop&w=800&q=80" alt="棋栱影院亲子厅的柔光座椅与宽敞过道" loading="lazy" width="800" height="500">
+          </div>
+          <div class="hall-body">
+            <h3>亲子厅 <span class="tag">家庭</span></h3>
+            <p>柔光灯带与加宽过道，配备儿童增高坐垫；音量适度下调，陪伴孩子看完整场更安心。</p>
+            <div class="hall-meta">
+              <span>96 座 · 柔光护眼</span>
+              <button class="hall-like" type="button" data-count="74" aria-pressed="false">♥ <span>74</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="hall-card" data-type="private">
+          <div class="hall-media">
+            <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=80" alt="棋栱影院私享厅的小型放映空间与可调节沙发" loading="lazy" width="800" height="500">
+          </div>
+          <div class="hall-body">
+            <h3>私享厅 <span class="tag">包场</span></h3>
+            <p>可调节沙发与小桌板，适合朋友聚会、生日观影与小型放映活动，支持提前布置。</p>
+            <div class="hall-meta">
+              <span>24 座 · 可包场</span>
+              <button class="hall-like" type="button" data-count="61" aria-pressed="false">♥ <span>61</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="hall-card" data-type="giant">
+          <div class="hall-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=80" alt="棋栱影院高帧率厅的深色墙面与高亮银幕" loading="lazy" width="800" height="500">
+          </div>
+          <div class="hall-body">
+            <h3>高帧率厅 <span class="tag">高帧</span></h3>
+            <p>支持高帧率片源放映，运动镜头更顺滑；适合纪录片、体育影像与动作场面密集的影片。</p>
+            <div class="hall-meta">
+              <span>132 座 · 高帧放映</span>
+              <button class="hall-like" type="button" data-count="53" aria-pressed="false">♥ <span>53</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="hall-card" data-type="private">
+          <div class="hall-media">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=80" alt="棋栱影院主题放映厅的暖色灯光与复古座椅" loading="lazy" width="800" height="500">
+          </div>
+          <div class="hall-body">
+            <h3>主题放映厅 <span class="tag">策展</span></h3>
+            <p>每月举办经典重映与小型策展放映，映后设交流环节，为影迷提供更多讨论空间。</p>
+            <div class="hall-meta">
+              <span>64 座 · 影迷专场</span>
+              <button class="hall-like" type="button" data-count="87" aria-pressed="false">♥ <span>87</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 今日影讯 + 搜索 -->
+  <section id="schedule" class="schedule" aria-labelledby="schedule-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">NOW SHOWING 今日影讯</span>
+        <h2 id="schedule-title">2026 年 12 月 3 日排片</h2>
+        <p>输入片名或影厅关键词即可筛选当日场次。棋栱影院每日 10:00 更新排片，会员可提前 3 天在线选座。</p>
+      </div>
+      <div class="search-row">
+        <div class="search-box">
+          <input type="search" id="movieSearch" placeholder="搜索片名 / 影厅，例如：巨幕" aria-label="搜索今日影片">
+        </div>
+        <span class="search-hint" id="searchHint">共 6 部影片在映</span>
+      </div>
+      <div class="movie-list" id="movieList">
+        <article class="movie-row" data-key="星轨之外 巨幕 科幻">
+          <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=200&q=70" alt="影片《星轨之外》科幻场景海报" loading="lazy" width="200" height="140">
+          <div class="movie-info">
+            <h3>星轨之外</h3>
+            <p>科幻 / 148 分钟 / 巨幕厅 · 全景声厅</p>
+          </div>
+          <div class="showtime"><span>13:20</span><span>16:10</span><span>19:30</span></div>
+        </article>
+        <article class="movie-row" data-key="长夜棋局 全景声 悬疑">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=200&q=70" alt="影片《长夜棋局》悬疑氛围剧照" loading="lazy" width="200" height="140">
+          <div class="movie-info">
+            <h3>长夜棋局</h3>
+            <p>悬疑 / 126 分钟 / 全景声厅 · 主题放映厅</p>
+          </div>
+          <div class="showtime"><span>14:40</span><span>18:00</span><span>21:20</span></div>
+        </article>
+        <article class="movie-row" data-key="山野来信 亲子 剧情">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=200&q=70" alt="影片《山野来信》山林自然风景剧照" loading="lazy" width="200" height="140">
+          <div class="movie-info">
+            <h3>山野来信</h3>
+            <p>剧情 / 108 分钟 / 亲子厅 · 高帧率厅</p>
+          </div>
+          <div class="showtime"><span>10:30</span><span>15:50</span><span>20:10</span></div>
+        </article>
+        <article class="movie-row" data-key="风起长街 巨幕 动作">
+          <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=200&q=70" alt="影片《风起长街》城市夜景动作场面剧照" loading="lazy" width="200" height="140">
+          <div class="movie-info">
+            <h3>风起长街</h3>
+            <p>动作 / 132 分钟 / 巨幕厅 · 高帧率厅</p>
+          </div>
+          <div class="showtime"><span>12:10</span><span>17:30</span><span>22:00</span></div>
+        </article>
+        <article class="movie-row" data-key="云端戏院 主题 文艺">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=200&q=70" alt="影片《云端戏院》舞台与灯光剧照" loading="lazy" width="200" height="140">
+          <div class="movie-info">
+            <h3>云端戏院</h3>
+            <p>文艺 / 96 分钟 / 主题放映厅 · 私享厅</p>
+          </div>
+          <div class="showtime"><span>11:20</span><span>16:40</span><span>19:00</span></div>
+        </article>
+        <article class="movie-row" data-key="小小航海家 亲子 动画">
+          <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=200&q=70" alt="影片《小小航海家》海洋与帆船动画剧照" loading="lazy" width="200" height="140">
+          <div class="movie-info">
+            <h3>小小航海家</h3>
+            <p>动画 / 88 分钟 / 亲子厅</p>
+          </div>
+          <div class="showtime"><span>09:40</span><span>13:50</span><span>18:20</span></div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult" hidden>没有找到匹配的影片，试试输入「巨幕」「亲子」或片名中的两个字。</p>
+    </div>
+  </section>
+
+  <!-- 会员权益 + 收藏 -->
+  <section id="member" aria-labelledby="member-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">MEMBERSHIP 会员权益</span>
+        <h2 id="member-title">选择与你的观影频率相配的会员</h2>
+        <p>棋栱影院会员卡支持在线选座、积分累计与专属场次。点击「收藏方案」可标记你倾向的卡种，方便到店咨询。</p>
+      </div>
+      <div class="member-grid">
+        <article class="member-card">
+          <h3>轻享卡</h3>
+          <div class="price">99<small> 元 / 年</small></div>
+          <ul>
+            <li>全年 2 张观影券</li>
+            <li>卖品 9 折</li>
+            <li>积分可抵现</li>
+          </ul>
+          <button class="fav-btn" type="button" data-plan="轻享卡" aria-pressed="false">收藏方案</button>
+        </article>
+        <article class="member-card">
+          <h3>银幕卡</h3>
+          <div class="price">299<small> 元 / 年</small></div>
+          <ul>
+            <li>全年 8 张观影券</li>
+            <li>提前 3 天选座</li>
+            <li>卖品 85 折</li>
+            <li>生日专场邀请</li>
+          </ul>
+          <button class="fav-btn" type="button" data-plan="银幕卡" aria-pressed="false">收藏方案</button>
+        </article>
+        <article class="member-card">
+          <h3>棋栱尊享卡</h3>
+          <div class="price">699<small> 元 / 年</small></div>
+          <ul>
+            <li>全年 20 张观影券</li>
+            <li>全景声厅优先选座</li>
+            <li>私享厅包场折扣</li>
+            <li>主题放映优先报名</li>
+          </ul>
+          <button class="fav-btn" type="button" data-plan="棋栱尊享卡" aria-pressed="false">收藏方案</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌动态 -->
+  <section id="activity" aria-labelledby="activity-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">NEWS 品牌动态</span>
+        <h2 id="activity-title">棋栱影院近期活动与影迷手记</h2>
+        <p>从经典重映到映后交流，棋栱影院希望把观影延伸成一次可以讨论的体验。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=80" alt="棋栱影院主题放映活动现场的观众与银幕" loading="lazy" width="1000" height="563">
+          <div class="news-body">
+            <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+            <h3>「冬夜重映计划」开启，四部经典影片回归巨幕厅</h3>
+            <p>棋栱影院在十二月推出冬夜重映计划，精选四部口碑影片于周末黄金场回归激光巨幕厅。活动期间，会员可凭积分兑换重映专场观影券，映后设十五分钟自由交流环节，欢迎带着朋友一起聊聊那些被时间验证过的镜头。</p>
+          </div>
+        </article>
+        <div class="news-side">
+          <article class="news-item">
+            <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+            <h4>全景声厅完成年度声场校准</h4>
+            <p>技术团队对全景声厅进行声道延时与声压复测，对白清晰度与环绕定位进一步优化，本周起恢复正常排片。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-20">2026 年 11 月 20 日</time>
+            <h4>亲子厅新增儿童增高坐垫</h4>
+            <p>亲子厅按年龄段补充增高坐垫，并调整入场动线，家长可在开场前十分钟优先入场安顿。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-12">2026 年 11 月 12 日</time>
+            <h4>会员积分兑换卖品上线</h4>
+            <p>棋栱影院会员积分现可兑换爆米花套餐与饮品，兑换入口位于会员中心，积分有效期同步延长。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head" style="margin-inline:auto;text-align:center">
+        <span class="sec-kicker">FAQ 常见问题</span>
+        <h2 id="faq-title">关于棋栱影院的常见疑问</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">棋栱影院的会员卡可以线上办理吗？<span class="arw" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。在线选座页面即可开通轻享卡、银幕卡与尊享卡，开通后即刻生效。到店也可在前台办理，工作人员会协助绑定手机号并说明积分规则。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">巨幕厅和全景声厅怎么选？<span class="arw" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>偏重视觉场面与画面细节的影片，推荐棋栱巨幕厅；偏重配乐、环境音与空间氛围的影片，更适合全景声厅。若时间允许，两部厅都体验一次会有更直观的感受。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">亲子厅对儿童年龄有要求吗？<span class="arw" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>亲子厅适合 3 岁以上儿童观影，影厅音量经过适度下调，并提供增高坐垫。为避免影响他人，建议家长在影片开始前完成入场与如厕安排。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">私享厅可以自行带片源包场吗？<span class="arw" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>私享厅支持自带正版片源包场，需提前三个工作日提交片源信息与授权说明，棋栱影院会安排技术测试，确认格式与画幅后再确认场次。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">积分和观影券会过期吗？<span class="arw" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>观影券有效期为开卡之日起 12 个月，积分在会员有效期内滚动累计，续费后继续保留。到期前三十天，棋栱影院会通过短信提醒。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="logo"><span class="logo-mark" aria-hidden="true">棋</span>棋栱影院</a>
+        <p>棋栱影院，城市沉浸式观影空间。激光巨幕、全景声与舒适座椅，让每一次落座都值得期待。</p>
+      </div>
+      <div class="footer-col">
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#halls">影厅矩阵</a></li>
+          <li><a href="#schedule">今日影讯</a></li>
+          <li><a href="#member">会员权益</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>观影服务</h4>
+        <ul>
+          <li><a href="#schedule">在线选座</a></li>
+          <li><a href="#member">会员积分</a></li>
+          <li><a href="#activity">主题活动</a></li>
+          <li><a href="#halls">包场咨询</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>到店指引</h4>
+        <ul>
+          <li>营业时间：10:00 - 24:00</li>
+          <li>影城位置：城市中心商业区四层</li>
+          <li>咨询电话：400-800-2026</li>
+          <li>交通：地铁 2 号线中心站 C 口</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 棋栱影院 保留所有权利</span>
+      <span>沉浸式观影 · 激光巨幕 · 全景声</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"棋栱影院",
+  "description":"棋栱影院是城市沉浸式观影空间，提供激光巨幕、杜比全景声、会员权益与每日影讯。",
+  "url":"https://www.qigong-cinema.example.com/",
+  "email":"hello@qigong-cinema.example.com",
+  "telephone":"400-800-2026",
+  "address":{
+    "@type":"PostalAddress",
+    "addressCountry":"CN",
+    "addressRegion":"城市中心商业区",
+    "streetAddress":"中心商业区四层"
+  },
+  "sameAs":[]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"棋栱影院",
+  "url":"https://www.qigong-cinema.example.com/",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.qigong-cinema.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && navLinks.classList.contains('open')){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 影厅筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var halls = document.querySelectorAll('.hall-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var count = 0;
+      halls.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-type') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) count++;
+      });
+      showToast('已显示 ' + count + ' 个影厅');
+    });
+  });
+
+  /* 影厅点赞 */
+  document.querySelectorAll('.hall-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      span.textContent = liked ? (base + 1) : base;
+      if(liked) showToast('已点赞，感谢你的喜欢');
+    });
+  });
+
+  /* 影片搜索过滤 */
+  var searchInput = document.getElementById('movieSearch');
+  var movieRows = document.querySelectorAll('.movie-row');
+  var noResult = document.getElementById('noResult');
+  var searchHint = document.getElementById('searchHint');
+  function filterMovies(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    movieRows.forEach(function(row){
+      var key = (row.getAttribute('data-key') + ' ' + row.textContent).toLowerCase();
+      var match = !q || key.indexOf(q) !== -1;
+      row.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    noResult.hidden = visible !== 0;
+    searchHint.textContent = q ? ('筛选出 ' + visible + ' 部影片') : '共 6 部影片在映';
+  }
+  searchInput.addEventListener('input', filterMovies);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ searchInput.value = ''; filterMovies(); }
+  });
+
+  /* 会员方案收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏方案 ✓' : '收藏方案';
+      showToast(saved ? ('已收藏「' + btn.getAttribute('data-plan') + '」') : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 分享提示（复制链接） */
+  var shareLink = document.createElement('button');
+  shareLink.type = 'button';
+  shareLink.className = 'nav-cta';
+  shareLink.textContent = '分享本站';
+  shareLink.style.marginLeft = '.4rem';
+  shareLink.style.border = 'none';
+  shareLink.style.cursor = 'pointer';
+  shareLink.style.fontFamily = 'inherit';
+  navLinks.lastElementChild.appendChild(shareLink);
+  shareLink.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，欢迎分享棋栱影院');
+      }).catch(function(){
+        showToast('分享链接：' + url);
+      });
+    } else {
+      showToast('分享链接：' + url);
+    }
+  });
+})();
+</script>
+</body>
+</html>
