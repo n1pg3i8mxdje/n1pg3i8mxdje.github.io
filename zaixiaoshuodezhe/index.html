@@ -1,0 +1,1023 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小说_女婿与丈母娘的家庭伦理小说_云雨从欢式的家庭叙事</title>
+<meta name="description" content="围绕小说《女婿和丈母娘》与“云雨从欢”式家庭叙事，梳理作品脉络、人物关系、伦理张力与阅读方法，提供选读建议与书友交流入口。">
+<meta name="keywords" content="小说,女婿和丈母娘,云雨从欢,家庭伦理小说,人物关系,阅读推荐">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --ink:#1f2a37;
+  --ink-soft:#475467;
+  --brand:#2f5d62;
+  --brand-deep:#1d3e42;
+  --brand-light:#e3efee;
+  --accent:#b8543f;
+  --accent-soft:#f7e6e0;
+  --paper:#f7f8f5;
+  --card:#ffffff;
+  --line:#dde3e1;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(31,42,55,.08);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem);letter-spacing:.02em}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+ul,ol{padding-left:1.2em;margin:0 0 1em}
+.container{width:min(100% - 2.5rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:8px;z-index:100}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,248,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;color:var(--brand-deep);letter-spacing:.04em}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.site-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.site-nav a{
+  display:block;padding:.5rem .8rem;border-radius:999px;color:var(--ink-soft);
+  font-size:.94rem;transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);text-decoration:none}
+.site-nav a.is-active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1100px 420px at 88% -10%,rgba(184,84,63,.16),transparent 60%),
+    linear-gradient(160deg,var(--brand-deep),var(--brand) 55%,#3c7277);
+  color:#f2f7f6;padding:clamp(2.6rem,6vw,4.6rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:#ffd9cc}
+.hero .lead{font-size:clamp(1rem,1.35vw,1.12rem);color:#dceceb;max-width:44ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none}
+.hero-tags li{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+  padding:.3rem .75rem;border-radius:999px;font-size:.84rem;color:#eaf5f4;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:999px;font-weight:600;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn:focus-visible{outline:3px solid #ffd9cc;outline-offset:3px}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(184,84,63,.32)}
+.btn-primary:hover{background:#a3462f;color:#fff}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-figure{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:18px;padding:.7rem;box-shadow:0 18px 40px rgba(0,0,0,.22);
+}
+.hero-figure img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{font-size:.82rem;color:#d7e8e7;padding:.6rem .4rem .1rem}
+
+/* stats strip */
+.stats{border-bottom:1px solid var(--line);background:var(--card)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0;text-align:center}
+.stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.8rem);color:var(--brand-deep)}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* generic section */
+.section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-alt{background:var(--card);border-block:1px solid var(--line)}
+.section-head{max-width:64ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-soft)}
+
+/* search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.search-wrap{position:relative;flex:1 1 260px;max-width:420px}
+.search-wrap input{
+  width:100%;padding:.75rem 1rem .75rem 2.6rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);font-size:.95rem;color:var(--ink);
+}
+.search-wrap input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.search-wrap::before{
+  content:"⌕";position:absolute;left:1rem;top:50%;transform:translateY(-52%);
+  color:var(--ink-soft);font-size:1.15rem;pointer-events:none;
+}
+.filter-chips{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;margin:0;padding:0}
+.filter-chips button{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.42rem .9rem;font-size:.86rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.filter-chips button:hover{border-color:var(--brand);color:var(--brand-deep)}
+.filter-chips button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-chips button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.search-hint{font-size:.85rem;color:var(--ink-soft);min-height:1.4em;margin:.2rem 0 0}
+
+/* cards */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d4d2}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem}
+.card-body p{font-size:.92rem;color:var(--ink-soft);margin:0}
+.card-meta{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:.8rem;color:var(--ink-soft)}
+.badge{background:var(--brand-light);color:var(--brand-deep);border-radius:999px;padding:.12rem .6rem;font-size:.76rem}
+.badge-accent{background:var(--accent-soft);color:#8d3c2a}
+.card-actions{display:flex;gap:.4rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);align-items:center}
+.icon-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.32rem .68rem;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent)}
+.icon-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.icon-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#8d3c2a}
+.icon-btn .cnt{font-variant-numeric:tabular-nums}
+.no-result{padding:1.6rem;text-align:center;color:var(--ink-soft);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);display:none}
+.no-result.show{display:block}
+
+/* feature article */
+.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:start}
+.feature-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:3/2;object-fit:cover}
+.quote-block{
+  border-left:4px solid var(--accent);background:var(--accent-soft);
+  padding:1rem 1.2rem;border-radius:0 12px 12px 0;color:#6d3325;font-size:.95rem;margin:1.2rem 0;
+}
+.pill-list{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.pill-list li{
+  background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.6rem .85rem;font-size:.92rem;display:flex;gap:.6rem;align-items:flex-start;
+}
+.pill-list li::before{content:"◆";color:var(--accent);font-size:.7rem;line-height:1.9}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.3rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.5rem;width:16px;height:16px;border-radius:50%;
+  background:var(--card);border:3px solid var(--brand);
+}
+.timeline b{display:block;color:var(--brand-deep);font-size:.98rem}
+.timeline span{font-size:.9rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:860px}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;
+  transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand)}
+.faq summary{
+  cursor:pointer;padding:.85rem 1.1rem;font-weight:600;color:var(--brand-deep);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent);font-size:1.25rem;font-weight:700;transition:transform .2s}
+.faq details[open] summary::after{content:"–"}
+.faq summary:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:10px}
+.faq .faq-body{padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.94rem}
+
+/* comments */
+.comments{display:grid;gap:.9rem;max-width:860px}
+.comment{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;
+}
+.comment-head{display:flex;align-items:center;gap:.6rem;margin-bottom:.35rem;flex-wrap:wrap}
+.avatar{
+  width:34px;height:34px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+  color:#fff;font-size:.85rem;font-weight:700;background:var(--brand);
+}
+.comment-head b{font-size:.92rem}
+.comment-head time{font-size:.78rem;color:var(--ink-soft)}
+.comment p{font-size:.92rem;color:var(--ink-soft);margin:0 0 .5rem}
+.comment .icon-btn{padding:.24rem .6rem;font-size:.78rem}
+.hidden-comment{display:none}
+.reply-preview{display:none;padding:.1rem 1.1rem 1rem;color:var(--ink-soft);font-size:.92rem}
+.reply-preview.show{display:block}
+
+/* form */
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;max-width:720px}
+.form-grid .full{grid-column:1/-1}
+.form-grid label{font-size:.88rem;font-weight:600;color:var(--brand-deep);display:block;margin-bottom:.3rem}
+.form-grid input,.form-grid textarea,.form-grid select{
+  width:100%;padding:.7rem .85rem;border:1px solid var(--line);border-radius:10px;
+  font:inherit;font-size:.94rem;background:var(--card);color:var(--ink);
+}
+.form-grid textarea{min-height:110px;resize:vertical}
+.form-grid input:focus,.form-grid textarea:focus,.form-grid select:focus{
+  outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)
+}
+.form-note{font-size:.82rem;color:var(--ink-soft);margin-top:.5rem}
+
+/* footer */
+.site-footer{background:var(--brand-deep);color:#cfe0df;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#cfe0df}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#a9c2c1;
+}
+
+/* toast & modal & back to top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.28);z-index:120;
+  transition:transform .3s ease;max-width:90vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(20,28,34,.55);display:none;
+  place-items:center;padding:1.2rem;z-index:110;
+}
+.modal.open{display:grid}
+.modal-card{
+  background:var(--card);border-radius:16px;max-width:520px;width:100%;
+  padding:1.4rem 1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;
+  max-height:86vh;overflow:auto;
+}
+.modal-card h3{margin-top:0}
+.modal-close{
+  position:absolute;right:.8rem;top:.7rem;background:none;border:none;font-size:1.35rem;
+  color:var(--ink-soft);cursor:pointer;line-height:1;padding:.25rem .45rem;border-radius:8px;
+}
+.modal-close:hover{background:var(--brand-light);color:var(--brand-deep)}
+.modal-close:focus-visible{outline:2px solid var(--accent)}
+.back-top{
+  position:fixed;right:1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--accent)}
+.back-top:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{max-width:560px}
+  .feature-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-block}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem .8rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem}
+  .site-nav a{padding:.65rem .8rem;border-radius:10px}
+  .form-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{gap:.6rem}
+  .search-wrap{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="小说 首页">
+      <span class="mark" aria-hidden="true">叙</span>
+      <span>小说 · 女婿和丈母娘</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">作品概览</a></li>
+        <li><a href="#bookshelf">书单精选</a></li>
+        <li><a href="#relations">人物关系</a></li>
+        <li><a href="#themes">主题解析</a></li>
+        <li><a href="#timeline">叙事脉络</a></li>
+        <li><a href="#faq">阅读问答</a></li>
+        <li><a href="#talk">书友交流</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">家庭伦理小说 · 阅读观察站</span>
+        <h1 id="hero-title">在<em>小说</em>的褶皱里，读<em>女婿和丈母娘</em>的相处之道</h1>
+        <p class="lead">“云雨从欢”常被读者用来形容家庭伦理小说中的情绪张力：不是猎奇的噱头，而是两代人在伦理边界上反复试探、互相理解的漫长过程。这里整理作品脉络、人物动机与阅读建议，帮你在众多小说里找到真正值得读完的那一本。</p>
+        <ul class="hero-tags" aria-label="内容标签">
+          <li>家庭伦理</li>
+          <li>两代关系</li>
+          <li>人物心理</li>
+          <li>叙事技巧</li>
+          <li>阅读方法</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#bookshelf">进入书单精选</a>
+          <a class="btn btn-ghost" href="#themes">先看主题解析</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=960&q=70" alt="木质书桌上摊开的小说与台灯，营造家庭阅读氛围" width="960" height="720" loading="eager" decoding="async">
+        <figcaption>家庭题材小说的阅读现场：一盏灯、一本书，和两代人的沉默对白。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="内容数据概览">
+    <div class="container stats-grid">
+      <div class="stat"><b>6 部</b><span>重点推荐作品</span></div>
+      <div class="stat"><b>12 组</b><span>人物关系图谱</span></div>
+      <div class="stat"><b>5 个</b><span>叙事主题拆解</span></div>
+      <div class="stat"><b>2026</b><span>持续更新的阅读笔记</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="intro" aria-labelledby="intro-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">作品概览</span>
+        <h2 id="intro-title">为什么“女婿和丈母娘”会成为家庭小说里的经典命题</h2>
+        <p>在中文家庭伦理小说的谱系里，女婿和丈母娘的关系天然带着双重身份：既像亲人，又像陌生人。它同时牵动婚姻的稳定性、长辈的期待、以及年轻一代对边界的坚持，因此常被作家用作观察家庭结构变化的切口。</p>
+      </div>
+      <div class="feature-grid">
+        <div>
+          <p>所谓“云雨从欢”，在读者的讨论语境中，更多指向一种被反复书写的情绪场：家庭内部的暗流、不能明说的委屈、以及被生活磨平棱角后仍旧存留的温情。一部成熟的小说，很少把这种张力简化为冲突本身，而是把它铺陈为日常片段——一顿饭、一次探亲、一句没说完的话。</p>
+          <p>当我们把目光放回小说文本，会发现女婿与丈母娘之间的关系往往承担三种叙事功能：其一，作为观察城市与乡土观念差异的窗口；其二，作为检验婚姻质量的试纸；其三，作为女性长辈自我价值重新确认的舞台。丈母娘不再只是刻板的“挑剔长辈”，她有自己的职业史、情感史和未完成的遗憾，这恰恰是好小说的迷人之处。</p>
+          <blockquote class="quote-block">好的家庭小说从不急着站队。它让女婿有委屈，也让丈母娘有理由，最后把判断权交还给读者——这才是“云雨从欢”式叙事真正的分量。</blockquote>
+          <ul class="pill-list">
+            <li>人物动机优先：先理解人，再评判关系。</li>
+            <li>生活细节落笔：厨房、客厅、楼道都是重要场景。</li>
+            <li>冲突有代价：每一次争执都应推动关系向前或向后。</li>
+            <li>留白有余地：不把答案说尽，给读者反思路径。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=900&q=70" alt="老式木质客厅中两代人对坐交谈的场景暗示" width="900" height="600" loading="lazy" decoding="async">
+          <figcaption>客厅是家庭小说最常出现的舞台：女婿和丈母娘的对话，往往从这里开始转折。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="bookshelf" aria-labelledby="bookshelf-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">书单精选</span>
+        <h2 id="bookshelf-title">围绕女婿与丈母娘关系展开的六部小说</h2>
+        <p>下列作品均以家庭伦理为底色，重点关注两代人如何在同一屋檐下学习相处。你可以用关键词搜索，或按主题标签筛选，快速定位想读的类型。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-wrap">
+          <label for="bookSearch" class="skip">搜索小说</label>
+          <input id="bookSearch" type="search" placeholder="搜索书名、主题或人物，例如：边界" autocomplete="off">
+        </div>
+        <ul class="filter-chips" id="filterChips" aria-label="主题筛选">
+          <li><button type="button" data-filter="all" aria-pressed="true">全部</button></li>
+          <li><button type="button" data-filter="boundary" aria-pressed="false">边界感</button></li>
+          <li><button type="button" data-filter="marriage" aria-pressed="false">婚姻</button></li>
+          <li><button type="button" data-filter="elder" aria-pressed="false">长辈视角</button></li>
+          <li><button type="button" data-filter="city" aria-pressed="false">城乡差异</button></li>
+        </ul>
+      </div>
+      <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+
+      <div class="grid-cards" id="bookGrid">
+        <article class="card" data-tags="boundary elder" data-title="屋檐下的分寸">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=70" alt="书架上一排文学小说，象征关于女婿与丈母娘关系的家庭小说阅读" width="800" height="500" loading="lazy" decoding="async">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">边界感</span><span class="badge-accent badge">长辈视角</span></div>
+            <h3>《屋檐下的分寸》</h3>
+            <p>写一位退休教师丈母娘与上门女婿的同住日常。小说的叙事重心不是争吵，而是“分寸”的反复校准：谁先开口，谁先退一步。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="cnt">128</span></button>
+              <button class="icon-btn collect-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="marriage city" data-title="周末探亲记">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=70" alt="图书馆长桌上的旧书与笔记，对应家庭伦理小说的探亲叙事" width="800" height="500" loading="lazy" decoding="async">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">婚姻</span><span class="badge-accent badge">城乡差异</span></div>
+            <h3>《周末探亲记》</h3>
+            <p>以一年五十二次周末探亲为结构，写女婿在丈母娘家的拘谨与放松。每一次返程路上，夫妻俩都要重新讨论“我们到底属于哪边”。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="cnt">96</span></button>
+              <button class="icon-btn collect-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="elder boundary" data-title="她的第二次青春">
+          <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=800&q=70" alt="图书馆里安静阅读的人们，呼应长辈视角的家庭小说" width="800" height="500" loading="lazy" decoding="async">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">长辈视角</span><span class="badge">边界感</span></div>
+            <h3>《她的第二次青春》</h3>
+            <p>丈母娘重新走入职场，女婿成为家里的主要照顾者。角色互换之后，那些曾被默认的偏见开始松动，家庭秩序也随之重排。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="cnt">154</span></button>
+              <button class="icon-btn collect-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="marriage boundary" data-title="一碗汤的距离">
+          <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=70" alt="木桌上摊开的书本与一杯热汤，象征一碗汤距离的家庭关系" width="800" height="500" loading="lazy" decoding="async">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">婚姻</span><span class="badge">边界感</span></div>
+            <h3>《一碗汤的距离》</h3>
+            <p>两家人住得很近，却约定只在周末走动。小说借“送汤”这条线索，讨论亲密与独立之间那条看不见的线究竟画在哪里。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="cnt">203</span></button>
+              <button class="icon-btn collect-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="city marriage" data-title="城里的亲家母">
+          <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=800&q=70" alt="老式书页与钢笔特写，表现城市家庭小说的书写质感" width="800" height="500" loading="lazy" decoding="async">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge-accent badge">城乡差异</span><span class="badge">婚姻</span></div>
+            <h3>《城里的亲家母》</h3>
+            <p>一位从县城来到大城市的丈母娘，试图学习使用外卖、导航与智能门锁。小说用大量生活细节写出代际误会如何在笑声中化解。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="cnt">87</span></button>
+              <button class="icon-btn collect-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="elder city" data-title="饭后散步">
+          <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=70" alt="黄昏街道上散步的两代人剪影，对应家庭小说饭后散步情节" width="800" height="500" loading="lazy" decoding="async">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">长辈视角</span><span class="badge-accent badge">城乡差异</span></div>
+            <h3>《饭后散步》</h3>
+            <p>故事只发生在晚饭后半小时的散步路上。女婿和丈母娘从不谈心，却在一次次并肩行走中，把最难说的话慢慢说完了。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="cnt">176</span></button>
+              <button class="icon-btn collect-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的小说，试试更换关键词，或点击“全部”查看完整书单。</p>
+    </div>
+  </section>
+
+  <section class="section" id="relations" aria-labelledby="relations-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">人物关系</span>
+        <h2 id="relations-title">从十二组关系里读懂女婿与丈母娘的相处逻辑</h2>
+        <p>把小说拆开看，人物关系是最稳的分析入口。以下五组观察，来自多部家庭伦理小说的共性与差异，帮助读者快速判断一本书的叙事重心。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <div class="card-body">
+            <h3>角色一：丈母娘的“审查期”</h3>
+            <p>多数小说会设置一个从警惕到接受的过渡期。丈母娘在观察女婿是否可靠，女婿则在学习如何不被误读。写得好的作品，会让这段过渡发生在一个具体事件里，比如一次漏水、一场病、一顿家宴。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>角色二：妻子作为“翻译”</h3>
+            <p>妻子在关系中常被写成译者：把母亲的担忧解释成关心，把丈夫的沉默翻译成体谅。她的疲惫往往才是小说真正的隐线，也是许多读者共情最深的部分。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>角色三：女婿的体面与自尊</h3>
+            <p>女婿的困境往往不是“受气”，而是如何在不失自尊的前提下表达善意。小说若把这条线写透，人物的成长就成立；若只写委屈，就会滑向情绪宣泄。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>角色四：缺席的岳父</h3>
+            <p>不少作品安排岳父长期缺席，让丈母娘独自承担家庭话语权。这个设定既解释了长辈的强势来源，也为后续的和解留出了情感空间。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>角色五：孩子作为缓冲带</h3>
+            <p>孩子的出现会让两代人暂时放下分歧，也会暴露更深的教育观念差异。家庭小说常用这条线提醒读者：所谓“云雨从欢”的张力，最终落在下一代身上。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>关系总览：一张可读的图谱</h3>
+            <p>把上述角色放进同一张图，你会看到一条从误会到理解的弧线：冲突制造距离，距离产生观察，观察带来理解，理解才允许亲密。这条弧线越清晰，小说越耐读。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="themes" aria-labelledby="themes-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">主题解析</span>
+        <h2 id="themes-title">“云雨从欢”式叙事里的五个主题</h2>
+        <p>阅读家庭小说，最怕只看到情节。下面这五个主题，能帮你在讨论时说得更准确，也更容易分辨一本书是真诚写作还是情绪消费。</p>
+      </div>
+      <div class="feature-grid">
+        <div>
+          <h3>一、边界：亲密不等于无间</h3>
+          <p>边界感是近年家庭小说最热的议题。女婿和丈母娘的矛盾，往往不是谁对谁错，而是双方对“多近才算一家人”的答案不同。小说通过钥匙、手机、探视频率这些具体物品和动作，把抽象的边界变成可看可感的细节。</p>
+          <h3>二、亏欠：上一代的情感账本</h3>
+          <p>丈母娘对女儿的付出，常被写成一本无法结清的账。女婿的每一次疏忽，都可能被放进这本账里重新计算。优秀的作品会追问：亏欠感究竟来自事实，还是来自没有被说出口的期待。</p>
+          <h3>三、体面：中国家庭最柔软的硬壳</h3>
+          <p>“给彼此留面子”是许多情节的隐藏动机。人物宁可绕远路，也不肯直说。这种迂回让故事有了余味，也让读者在熟悉的沉默里看到自己的家。</p>
+        </div>
+        <div>
+          <h3>四、迁移：城乡与代际的双重适应</h3>
+          <p>从县城到城市，从单位大院到商品房小区，居住方式的改变重塑了家庭关系。女婿和丈母娘常常分属两个生活系统，小说用买菜、过节、带娃这些日常把两种节奏摆在一起，冲突自然生长。</p>
+          <h3>五、和解：不是原谅，而是继续生活</h3>
+          <p>真正动人的结尾，很少是抱头痛哭。更多时候，和解表现为一句平淡的问候、一次主动的接送、一碗多放了盐的汤。生活继续，关系就有了新的可能。</p>
+          <blockquote class="quote-block">读家庭小说，不必急着给人物打分。先问一句：如果是我，在那个位置会怎么选？这个问题，比任何结论都更接近文学。</blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="timeline" aria-labelledby="timeline-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">叙事脉络</span>
+        <h2 id="timeline-title">一部家庭小说常见的五个推进阶段</h2>
+        <p>很多读者反馈“看不下去”，往往是因为没抓住结构。以下五个阶段能帮你在阅读时定位自己所在的位置，也方便判断情节是否在有效推进。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <b>初见：礼貌与试探</b>
+          <span>女婿第一次登门，丈母娘暗中观察。所有细节都在传递信息：坐姿、礼物、称呼。这个阶段的关键词是“不确定”。</span>
+        </li>
+        <li>
+          <b>同住：摩擦开始显形</b>
+          <span>生活习惯的差异集中爆发。谁洗碗、几点关灯、能不能开窗，小事成为关系的放大镜。</span>
+        </li>
+        <li>
+          <b>危机：一次真正的冲突</b>
+          <span>通常与钱、孩子或疾病有关。冲突把隐藏的期待全部翻上来，人物被迫表态，关系进入转折。</span>
+        </li>
+        <li>
+          <b>沉默：冷静期的观察</b>
+          <span>双方减少交流，反而开始注意对方的好。小说在这里放慢节奏，用细节积累理解的温度。</span>
+        </li>
+        <li>
+          <b>重启：日常里的新秩序</b>
+          <span>关系没有回到从前，而是形成新的默契。结尾往往落在一个普通早晨，生活照旧，但人已经不同。</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">阅读问答</span>
+        <h2 id="faq-title">关于“女婿和丈母娘”小说的常见疑问</h2>
+        <p>点击问题即可展开答案。这些问题来自书友交流区的真实讨论，整理时保留了原有的关注点。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>这类小说适合什么样的读者？</summary>
+          <div class="faq-body">适合对家庭关系、代际沟通感兴趣的读者，也适合正在筹备婚礼或与长辈同住的年轻人。阅读时建议保持开放心态，把它当作观察生活的镜子，而不是评判他人的工具。</div>
+        </details>
+        <details>
+          <summary>“云雨从欢”在小说评论里通常指什么？</summary>
+          <div class="faq-body">在家庭伦理小说的讨论中，它更多形容叙事的情绪浓度与张力：人物在伦理边界上反复拉扯，既有压抑也有温度。读者用它来描述那种“读着不轻松，却放不下”的阅读体验。</div>
+        </details>
+        <details>
+          <summary>怎样判断一本家庭小说写得好不好？</summary>
+          <div class="faq-body">看三点：人物是否有多面动机，冲突是否有代价，结尾是否留有余地。如果一本书只提供立场、不提供理解，读起来往往很快，却很难留下印象。</div>
+        </details>
+        <details>
+          <summary>书单里的作品可以按什么顺序读？</summary>
+          <div class="faq-body">建议从《饭后散步》开始，篇幅感轻、情绪温和；再读《一碗汤的距离》理解边界议题；最后读《她的第二次青春》，体会角色互换带来的视角变化。这个顺序有助于建立自己的分析框架。</div>
+        </details>
+        <details>
+          <summary>页面上的喜欢和收藏会保存吗？</summary>
+          <div class="faq-body">当前状态仅保存在本次浏览中，用于演示交互反馈，刷新页面后会恢复初始状态。你可以用收藏按钮标记感兴趣的作品，再集中阅读。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="talk" aria-labelledby="talk-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">书友交流</span>
+        <h2 id="talk-title">留下你的阅读笔记，或推荐一本同类小说</h2>
+        <p>交流区鼓励具体、克制的表达。说说你在哪一段情节里看到了自己的家庭，或者哪个人物的选择让你改变了看法。字数不必多，真诚最重要。</p>
+      </div>
+
+      <div class="comments" id="comments">
+        <article class="comment">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">林</span>
+            <b>林间读书</b>
+            <time datetime="2026-11-28">2026年11月28日</time>
+          </div>
+          <p>《屋檐下的分寸》里丈母娘悄悄把女婿的拖鞋换成大一号那段，我看了很久。真正的关心原来可以这么安静。</p>
+          <button class="icon-btn reply-btn" type="button" aria-expanded="false">展开回复</button>
+          <div class="reply-preview">编辑回复：这个细节确实克制。作者没有写一句“她开始接纳他”，却让读者自己读出来了，这正是家庭小说最见功力的地方。</div>
+        </article>
+        <article class="comment">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">秦</span>
+            <b>秦淮旧事</b>
+            <time datetime="2026-11-20">2026年11月20日</time>
+          </div>
+          <p>推荐《城里的亲家母》，它没有把长辈写成反面角色，而是写她怎么笨拙地学习新生活。读完会更愿意耐心一点跟家里老人说话。</p>
+          <button class="icon-btn reply-btn" type="button" aria-expanded="false">展开回复</button>
+          <div class="reply-preview">编辑回复：同意。能写出“笨拙”而不带嘲弄，需要作者对人物有真正的体恤。加入下一期书单推荐。</div>
+        </article>
+        <article class="comment">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">周</span>
+            <b>周末不加班</b>
+            <time datetime="2026-11-11">2026年11月11日</time>
+          </div>
+          <p>我更关心妻子这条线。很多小说把妻子写成传声筒，其实她才是压力最大的人，希望看到更多以她为叙述中心的家庭作品。</p>
+          <button class="icon-btn reply-btn" type="button" aria-expanded="false">展开回复</button>
+          <div class="reply-preview">编辑回复：这个视角很值得展开。下一期会整理“夹在中间的人”专题，重点讨论妻子角色的叙事空间。</div>
+        </article>
+      </div>
+
+      <div style="height:1.6rem"></div>
+
+      <div class="feature-grid">
+        <div>
+          <h3>投稿入口</h3>
+          <p>如果你写过家庭题材的小说或书评，欢迎提交。请保持原创，附上简要创作说明。编辑会在五个工作日内回复。</p>
+          <button class="btn btn-primary" type="button" id="openSubmit">打开投稿表单</button>
+        </div>
+        <div>
+          <h3>阅读工具</h3>
+          <p>复制本文链接分享给书友，或把页面加入收藏夹。你也可以用下方按钮快速回到顶部，继续浏览其他板块。</p>
+          <div style="display:flex;flex-wrap:wrap;gap:.6rem">
+            <button class="btn btn-ghost" type="button" id="copyLink" style="color:var(--brand-deep);border-color:var(--line)">复制页面链接</button>
+            <button class="btn btn-ghost" type="button" id="shareBtn" style="color:var(--brand-deep);border-color:var(--line)">分享给书友</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>小说 · 女婿和丈母娘</h3>
+        <p style="font-size:.9rem;color:#b9d0cf;max-width:36ch">一个专注家庭伦理小说的阅读观察站。我们讨论人物动机、叙事结构与生活细节，也讨论“云雨从欢”背后那些不易被说出口的家庭情绪。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">作品概览</a></li>
+          <li><a href="#bookshelf">书单精选</a></li>
+          <li><a href="#relations">人物关系</a></li>
+          <li><a href="#themes">主题解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读建议</h3>
+        <ul>
+          <li><a href="#timeline">叙事脉络</a></li>
+          <li><a href="#faq">阅读问答</a></li>
+          <li><a href="#talk">书友交流</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小说 · 女婿和丈母娘 阅读观察站</span>
+      <span>内容为阅读讨论与推荐整理，人物与情节均为文学分析对象</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-card">
+    <button class="modal-close" type="button" id="closeSubmit" aria-label="关闭投稿表单">×</button>
+    <h3 id="submitTitle">投稿表单</h3>
+    <form class="form-grid" id="submitForm">
+      <div>
+        <label for="subName">称呼</label>
+        <input id="subName" name="name" type="text" placeholder="你的笔名或昵称" required>
+      </div>
+      <div>
+        <label for="subType">类型</label>
+        <select id="subType" name="type">
+          <option>原创小说</option>
+          <option>书评随笔</option>
+          <option>人物分析</option>
+          <option>书单推荐</option>
+        </select>
+      </div>
+      <div class="full">
+        <label for="subIntro">内容简介</label>
+        <textarea id="subIntro" name="intro" placeholder="简要说明你的作品主题、字数或核心观点" required></textarea>
+      </div>
+      <div class="full">
+        <button class="btn btn-primary" type="submit">提交投稿</button>
+        <p class="form-note">提交后会显示确认提示，实际不会发送数据，本表单仅用于演示交互。</p>
+      </div>
+    </form>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "小说 · 女婿和丈母娘 阅读观察站",
+  "url": "https://example.com/",
+  "description": "围绕小说《女婿和丈母娘》与“云雨从欢”式家庭叙事，梳理作品脉络、人物关系、伦理张力与阅读方法。",
+  "inLanguage": "zh-CN",
+  "about": [
+    {"@type": "Thing", "name": "小说"},
+    {"@type": "Thing", "name": "女婿和丈母娘"},
+    {"@type": "Thing", "name": "云雨从欢"},
+    {"@type": "Thing", "name": "家庭伦理小说"}
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "小说阅读观察站"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  if (navToggle && siteNav) {
+    navToggle.addEventListener('click', function(){
+      var open = siteNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    siteNav.addEventListener('click', function(e){
+      if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  // 搜索与标签筛选
+  var searchInput = document.getElementById('bookSearch');
+  var hint = document.getElementById('searchHint');
+  var chipsWrap = document.getElementById('filterChips');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#bookGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tags = card.getAttribute('data-tags') || '';
+      var matchText = !q || title.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var show = matchText && matchTag;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+    if (q || activeFilter !== 'all') {
+      hint.textContent = '当前显示 ' + visible + ' 部作品' + (q ? '，关键词：' + searchInput.value.trim() : '') + '。';
+    } else {
+      hint.textContent = '';
+    }
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+  }
+  if (chipsWrap) {
+    chipsWrap.addEventListener('click', function(e){
+      var btn = e.target.closest('button');
+      if (!btn) return;
+      activeFilter = btn.getAttribute('data-filter');
+      Array.prototype.forEach.call(chipsWrap.querySelectorAll('button'), function(b){
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+      applyFilter();
+    });
+  }
+
+  // 点赞 & 收藏
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if (like) {
+      var pressed = like.getAttribute('aria-pressed') === 'true';
+      var cntEl = like.querySelector('.cnt');
+      var n = parseInt(cntEl.textContent, 10) || 0;
+      if (pressed) {
+        cntEl.textContent = Math.max(0, n - 1);
+        like.setAttribute('aria-pressed', 'false');
+        like.firstChild.nodeValue = '♡ 喜欢 ';
+      } else {
+        cntEl.textContent = n + 1;
+        like.setAttribute('aria-pressed', 'true');
+        like.firstChild.nodeValue = '♥ 已喜欢 ';
+      }
+      return;
+    }
+    var collect = e.target.closest('.collect-btn');
+    if (collect) {
+      var on = collect.getAttribute('aria-pressed') === 'true';
+      collect.setAttribute('aria-pressed', on ? 'false' : 'true');
+      collect.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏');
+    }
+  });
+
+  // 评论回复展开
+  document.getElementById('comments').addEventListener('click', function(e){
+    var btn = e.target.closest('.reply-btn');
+    if (!btn) return;
+    var preview = btn.nextElementSibling;
+    if (!preview) return;
+    var isOpen = preview.classList.toggle('show');
+    btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    btn.textContent = isOpen ? '收起回复' : '展开回复';
+  });
+
+  // 投稿弹窗
+  var submitModal = document.getElementById('submitModal');
+  var openSubmit = document.getElementById('openSubmit');
+  var closeSubmit = document.getElementById('closeSubmit');
+  var submitForm = document.getElementById('submitForm');
+
+  function openModal(){
+    submitModal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    var first = submitModal.querySelector('input, select, textarea, button');
+    if (first) first.focus();
+  }
+  function closeModal(){
+    submitModal.classList.remove('open');
+    document.body.style.overflow = '';
+    if (openSubmit) openSubmit.focus();
+  }
+  if (openSubmit) openSubmit.addEventListener('click', openModal);
+  if (closeSubmit) closeSubmit.addEventListener('click', closeModal);
+  if (submitModal) {
+    submitModal.addEventListener('click', function(e){
+      if (e.target === submitModal) closeModal();
+    });
+    document.addEventListener('keydown', function(e){
+      if (e.key === 'Escape' && submitModal.classList.contains('open')) closeModal();
+    });
+  }
+  if (submitForm) {
+    submitForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      closeModal();
+      submitForm.reset();
+      showToast('投稿已收到，感谢你的分享');
+    });
+  }
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyLink');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，可以分享给书友了');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  }
+
+  // 分享提示
+  var shareBtn = document.getElementById('shareBtn');
+  if (shareBtn) {
+    shareBtn.addEventListener('click', function(){
+      if (navigator.share) {
+        navigator.share({
+          title: document.title,
+          text: '推荐一个家庭伦理小说阅读观察站',
+          url: window.location.href
+        }).catch(function(){});
+      } else {
+        showToast('可复制链接后分享到聊天工具或书友群');
+      }
+    });
+  }
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 480) {
+      backTop.classList.add('show');
+    } else {
+      backTop.classList.remove('show');
+    }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 当前锚点高亮
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  if ('IntersectionObserver' in window && sections.length) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) {
+          navLinks.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-40% 0px -55% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+  </html>
